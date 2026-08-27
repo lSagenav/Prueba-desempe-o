@@ -1,0 +1,10 @@
+export default {
+  brand: 'Riwi Messaging', signInTitle: 'Welcome back', signInSubtitle: 'Sign in to continue with your team.',
+  email: 'Email address', password: 'Password', signIn: 'Sign in', signingIn: 'Signing in…', invalidCredentials: 'We could not sign you in. Check your details.',
+  conversations: 'Conversations', newConversation: 'New conversation', newConversationPrompt: 'Enter the user email:', userNotFound: 'User not found.', userSearchPlaceholder: 'Search by name or email…', noUsers: 'No other users available.', search: 'Search messages', searchPlaceholder: 'Search your conversations…', noConversations: 'You have no conversations.',
+  noMessages: 'No messages yet. Start the conversation.', loadOlder: 'Load older messages', loading: 'Loading…', retry: 'Retry', sent: 'Sent', pending: 'Sending…', failed: 'Not sent',
+  composerPlaceholder: 'Write a message…', send: 'Send', edited: 'edited', deleted: 'Message deleted', edit: 'Edit', remove: 'Delete', cancel: 'Cancel', save: 'Save', confirmDelete: 'Delete this message?',
+  copilot: 'Copilot', copilotTitle: 'Your Riwi copilot', copilotDescription: 'Ask about information available in your conversations.', copilotPlaceholder: 'Ask about your conversations…', copilotAsk: 'Ask', copilotThinking: 'Searching authorized context…', copilotEmpty: 'Answers use only messages you are allowed to access.', sources: 'Sources', insufficientContext: 'I could not find enough authorized context to answer safely.', forbiddenQuestion: 'I cannot access conversations or messages you do not have permission to view.', outOfScope: 'That request is outside the copilot’s safe scope.', copilotError: 'A response could not be generated. Please try again.',
+  profile: 'Profile', profileName: 'Name', profileJobTitle: 'Job title', profileError: 'The profile could not be saved.', saving: 'Saving…', logout: 'Sign out', language: 'Language', spanish: 'Spanish', english: 'English',
+  errorTitle: 'Something went wrong', tryAgain: 'Try again', searchResults: 'Results', noResults: 'No messages found.', online: 'Online', offline: 'Reconnecting…', selectConversation: 'Select a conversation',
+} as const;

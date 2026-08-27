@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+postgres_data/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Archivos vacíos generados accidentalmente por salida de Docker/BuildKit.
+frontend/=
+frontend/CACHED
+frontend/exporting
+frontend/naming
+frontend/reading
+frontend/transferring
+frontend/writing
+frontend/[[]backend
+frontend/[[]backend]
+frontend/[[]frontend
+frontend/[[]frontend]
+frontend/[[]internal]

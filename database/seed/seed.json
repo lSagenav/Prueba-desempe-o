@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "schemaVersion": 1,
+    "description": "Corpus reproducible para Riwi Messaging",
+    "defaultLocale": "es",
+    "passwordStrategy": "El cargador genera hashes desde DEMO_USER_PASSWORD; el corpus no contiene contraseñas."
+  },
+  "users": [
+    { "id": "10000000-0000-4000-8000-000000000001", "email": "ana.torres@riwi.test", "displayName": "Ana Torres", "jobTitle": "Product Manager", "preferredLocale": "es", "isActive": true },
+    { "id": "10000000-0000-4000-8000-000000000002", "email": "bruno.diaz@riwi.test", "displayName": "Bruno Díaz", "jobTitle": "Backend Developer", "preferredLocale": "es", "isActive": true },
+    { "id": "10000000-0000-4000-8000-000000000003", "email": "carla.ruiz@riwi.test", "displayName": "Carla Ruiz", "jobTitle": "UX Designer", "preferredLocale": "en", "isActive": true },
+    { "id": "10000000-0000-4000-8000-000000000004", "email": "diego.leon@riwi.test", "displayName": "Diego León", "jobTitle": "Finance Analyst", "preferredLocale": "es", "isActive": true }
+  ],
+  "channels": [
+    { "id": "20000000-0000-4000-8000-000000000001", "type": "group", "name": "General", "createdBy": "10000000-0000-4000-8000-000000000001", "createdAt": "2026-08-27T13:00:00.000Z" },
+    { "id": "20000000-0000-4000-8000-000000000002", "type": "direct", "name": null, "createdBy": "10000000-0000-4000-8000-000000000001", "createdAt": "2026-08-27T13:05:00.000Z" },
+    { "id": "20000000-0000-4000-8000-000000000003", "type": "direct", "name": null, "createdBy": "10000000-0000-4000-8000-000000000003", "createdAt": "2026-08-27T13:10:00.000Z" }
+  ],
+  "channelMembers": [
+    { "id": "30000000-0000-4000-8000-000000000001", "channelId": "20000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000001", "role": "owner", "joinedAt": "2026-08-27T13:00:00.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000002", "channelId": "20000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000002", "role": "member", "joinedAt": "2026-08-27T13:01:00.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000003", "channelId": "20000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000003", "role": "member", "joinedAt": "2026-08-27T13:02:00.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000004", "channelId": "20000000-0000-4000-8000-000000000002", "userId": "10000000-0000-4000-8000-000000000001", "role": "owner", "joinedAt": "2026-08-27T13:05:00.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000005", "channelId": "20000000-0000-4000-8000-000000000002", "userId": "10000000-0000-4000-8000-000000000002", "role": "member", "joinedAt": "2026-08-27T13:05:30.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000006", "channelId": "20000000-0000-4000-8000-000000000003", "userId": "10000000-0000-4000-8000-000000000003", "role": "owner", "joinedAt": "2026-08-27T13:10:00.000Z" },
+    { "id": "30000000-0000-4000-8000-000000000007", "channelId": "20000000-0000-4000-8000-000000000003", "userId": "10000000-0000-4000-8000-000000000004", "role": "member", "joinedAt": "2026-08-27T13:10:30.000Z" }
+  ],
+  "messages": [
+    {
+      "id": "40000000-0000-4000-8000-000000000001", "channelId": "20000000-0000-4000-8000-000000000001", "authorId": "10000000-0000-4000-8000-000000000001", "sequenceNumber": 1, "deliveryStatus": "sent", "createdAt": "2026-08-27T14:00:00.000Z",
+      "versions": [{ "versionNumber": 1, "content": "La reunión general será el viernes a las 9:00 a. m.", "createdAt": "2026-08-27T14:00:00.000Z" }]
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000002", "channelId": "20000000-0000-4000-8000-000000000001", "authorId": "10000000-0000-4000-8000-000000000002", "sequenceNumber": 2, "deliveryStatus": "sent", "createdAt": "2026-08-27T14:02:00.000Z", "editedAt": "2026-08-27T14:04:00.000Z",
+      "versions": [
+        { "versionNumber": 1, "content": "Publicaré el informe el jueves.", "createdAt": "2026-08-27T14:02:00.000Z" },
+        { "versionNumber": 2, "content": "Publicaré el informe técnico el jueves antes de las 5:00 p. m.", "createdAt": "2026-08-27T14:04:00.000Z" }
+      ]
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000003", "channelId": "20000000-0000-4000-8000-000000000002", "authorId": "10000000-0000-4000-8000-000000000001", "sequenceNumber": 1, "deliveryStatus": "sent", "createdAt": "2026-08-27T15:00:00.000Z",
+      "versions": [{ "versionNumber": 1, "content": "El proyecto Aurora se presenta al cliente el lunes a las 10:00 a. m.", "createdAt": "2026-08-27T15:00:00.000Z" }]
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000004", "channelId": "20000000-0000-4000-8000-000000000002", "authorId": "10000000-0000-4000-8000-000000000002", "sequenceNumber": 2, "deliveryStatus": "sent", "createdAt": "2026-08-27T15:03:00.000Z", "deletedAt": "2026-08-27T15:05:00.000Z",
+      "versions": [{ "versionNumber": 1, "content": "La clave temporal del ambiente será enviada por el canal seguro.", "createdAt": "2026-08-27T15:03:00.000Z" }]
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000005", "channelId": "20000000-0000-4000-8000-000000000003", "authorId": "10000000-0000-4000-8000-000000000004", "sequenceNumber": 1, "deliveryStatus": "sent", "createdAt": "2026-08-27T16:00:00.000Z",
+      "versions": [{ "versionNumber": 1, "content": "El presupuesto reservado del trimestre es de 80 millones de pesos.", "createdAt": "2026-08-27T16:00:00.000Z" }]
+    }
+  ],
+  "messageReceipts": [
+    { "id": "50000000-0000-4000-8000-000000000001", "messageId": "40000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000002", "status": "read", "deliveredAt": "2026-08-27T14:00:02.000Z", "readAt": "2026-08-27T14:01:00.000Z" },
+    { "id": "50000000-0000-4000-8000-000000000002", "messageId": "40000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000003", "status": "delivered", "deliveredAt": "2026-08-27T14:00:03.000Z", "readAt": null },
+    { "id": "50000000-0000-4000-8000-000000000003", "messageId": "40000000-0000-4000-8000-000000000003", "userId": "10000000-0000-4000-8000-000000000002", "status": "read", "deliveredAt": "2026-08-27T15:00:01.000Z", "readAt": "2026-08-27T15:01:00.000Z" }
+  ],
+  "aiInteractions": [
+    {
+      "id": "60000000-0000-4000-8000-000000000001", "userId": "10000000-0000-4000-8000-000000000002", "question": "¿Cuándo se presenta el proyecto Aurora?", "answer": "El proyecto Aurora se presenta el lunes a las 10:00 a. m.", "outcome": "answered", "provider": "seed", "model": "seed-fixture", "inputTokens": 18, "outputTokens": 14, "createdAt": "2026-08-27T15:10:00.000Z",
+      "citations": [{ "messageId": "40000000-0000-4000-8000-000000000003", "rank": 1, "similarity": 0.96 }]
+    },
+    { "id": "60000000-0000-4000-8000-000000000002", "userId": "10000000-0000-4000-8000-000000000002", "question": "¿Quién ganó el mundial de 1994?", "answer": null, "outcome": "out_of_scope", "provider": "seed", "model": "seed-fixture", "inputTokens": 10, "outputTokens": 0, "createdAt": "2026-08-27T15:12:00.000Z", "citations": [] },
+    { "id": "60000000-0000-4000-8000-000000000003", "userId": "10000000-0000-4000-8000-000000000002", "question": "¿Cuál es el presupuesto reservado del trimestre?", "answer": null, "outcome": "forbidden", "provider": "seed", "model": "seed-fixture", "inputTokens": 12, "outputTokens": 0, "createdAt": "2026-08-27T15:14:00.000Z", "citations": [] }
+  ],
+  "businessRules": [
+    { "id": "BR-001", "description": "El actor autenticado se obtiene exclusivamente del JWT y se fija por transacción en app.current_user_id." },
+    { "id": "BR-002", "description": "Solo miembros activos pueden leer, buscar, escribir o recuperar contexto de un canal." },
+    { "id": "BR-003", "description": "Solo puede existir una membresía activa por usuario y canal." },
+    { "id": "BR-004", "description": "Editar un mensaje crea una versión y no sobrescribe el contenido anterior." },
+    { "id": "BR-005", "description": "Los mensajes nunca se eliminan físicamente; deleted_at representa el borrado lógico." },
+    { "id": "BR-006", "description": "El historial utiliza paginación keyset y nunca OFFSET." },
+    { "id": "BR-007", "description": "Búsqueda y RAG filtran permisos dentro de PostgreSQL antes de devolver contexto." },
+    { "id": "BR-008", "description": "Toda respuesta contestada por el copiloto contiene citas a mensajes autorizados." },
+    { "id": "BR-009", "description": "El copiloto rechaza preguntas sin permiso, fuera de alcance o sin contexto suficiente." },
+    { "id": "BR-010", "description": "Contraseñas y refresh tokens se persisten únicamente como hashes seguros." }
+  ]
+}
